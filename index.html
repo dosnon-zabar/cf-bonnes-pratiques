@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Comfluence · Guide de bonnes pratiques</title>
+<link rel="icon" type="image/jpeg" href="assets/favicon.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="gate" id="gate" hidden>
+  <div class="gate-bg"></div>
+  <form class="gate-card" id="gate-form" autocomplete="off">
+    <img class="gate-logo" src="assets/comfluence-logo.svg" alt="Comfluence" />
+    <div class="gate-eyebrow">Accès restreint</div>
+    <h1 class="gate-title">Guide de bonnes pratiques <span>· V1</span></h1>
+    <p class="gate-lede">Ce document est confidentiel. Saisissez le mot de passe pour y accéder.</p>
+    <label class="gate-field">
+      <span>Mot de passe</span>
+      <input type="password" id="gate-input" autofocus required spellcheck="false" />
+    </label>
+    <button type="submit" class="gate-btn">Entrer →</button>
+    <div class="gate-error" id="gate-error" aria-live="polite"></div>
+    <div class="gate-foot">Comfluence · Avril 2026</div>
+  </form>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="#cover" data-target="cover" aria-label="Comfluence">
+    <img src="assets/comfluence-logo.svg" alt="Comfluence" />
+  </a>
+  <nav class="mainnav">
+    <a href="#cover" data-target="cover">Accueil</a>
+    <a href="#preambule" data-target="preambule">Préambule</a>
+    <a href="#phase1" data-target="phase1">Le cycle</a>
+    <a href="#annexes" data-target="annexes">Annexes</a>
+  </nav>
+  <nav class="counter"><span id="cur">01</span><span class="sep">/</span><span id="tot">13</span></nav>
+</header>
+
+<footer class="footbar">
+  <div class="meta">
+    <span>Comfluence · Guide de bonnes pratiques</span>
+    <span class="dot">·</span>
+    <span>Avril 2026</span>
+    <span class="dot">·</span>
+    <span>Structure V5</span>
+  </div>
+</footer>
+
+<main class="deck" id="deck">
+
+  <!-- ============================================================ -->
+  <!-- COVER -->
+  <!-- ============================================================ -->
+  <section class="slide cover lucius-slide" id="cover">
+    <div class="slide-main">
+      <div class="cover-grid">
+        <div class="cover-left">
+          <div class="eyebrow">Guide de bonnes pratiques · Comfluence</div>
+          <h1 class="display">Bonnes pratiques en influence digitale.</h1>
+          <div class="cover-meta">
+            <div><span class="k">Format</span><span class="v">PDF 15-20 pages</span></div>
+            <div><span class="k">Statut</span><span class="v">Structure V5 - à valider Vincent</span></div>
+            <div><span class="k">Principe</span><span class="v">Cycle de vie d'une mission</span></div>
+            <div><span class="k">Architecture</span><span class="v">Préambule (cadre) + Cycle (5 phases) + Annexes</span></div>
+          </div>
+        </div>
+        <div class="cover-right">
+          <div class="card big-card">
+            <div class="card-num">00</div>
+            <div class="card-label">Principe du document</div>
+            <p class="card-question"><em>Un compagnon de route qui accompagne chaque étape d'un projet, de l'avant-vente à la capitalisation.</em></p>
+            <div class="card-body">Chaque phase pose les bonnes pratiques digitales au moment où elles sont utiles. Les principes fondamentaux sont posés en préambule puis irriguent chaque phase du cycle.</div>
+          </div>
+        </div>
+      </div>
+      <div class="hint">Scrollez pour faire défiler les slides ou utilisez les flèches ← → de votre clavier.</div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- INTRO - Principe du document -->
+  <!-- ============================================================ -->
+  <section class="slide center" id="principe">
+    <div class="slide-main">
+      <div class="kicker">Introduction · Principe du document</div>
+      <h2 class="h-display wide" style="max-width:24ch"><span class="accent">Un compagnon de route</span>, pas un catalogue de process.</h2>
+      <p class="big-lede" style="margin-top:24px">Ce guide est organisé autour du <strong>cycle de vie d'une mission</strong>. Il accompagne chaque étape d'un projet, de l'avant-vente à la capitalisation.</p>
+      <div class="grid-3" style="margin-top:28px">
+        <div class="card">
+          <div class="card-num">→</div>
+          <h4>Les bonnes pratiques au bon moment</h4>
+          <p>Chaque phase pose les réflexes digitaux au moment où ils sont utiles - pas avant, pas après.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">→</div>
+          <h4>Des principes qui irriguent le cycle</h4>
+          <p>Vision, collaboration inter-pôles, lecture du terrain numérique&nbsp;: posés en préambule, ils traversent chaque phase.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">→</div>
+          <h4>Un fil rouge&nbsp;: brief et validation</h4>
+          <p>Le brief client nourrit le brief livrable, le brief livrable conditionne la production, la validation se reporte au brief.</p>
+        </div>
+      </div>
+    </div>
+    <aside class="lucius-note">
+      <div class="note-block nb-vincent">
+        <div class="label vincent">Note pour Vincent</div>
+        <p class="italic-intro">Pourquoi cette structure.</p>
+        <p>Ce qu'on observe chez Comfluence, c'est que les avant-ventes sont souvent faites sans dimension digitale, que le cadrage des missions est sommaire, et que la capitalisation est quasi inexistante.</p>
+        <p>Plutôt que de pointer ces manques, on a choisi de présenter le cycle complet comme s'il allait de soi. Le guide enseigne le cadre de travail par sa structure, sans en faire un reproche.</p>
+        <p>C'est un référentiel opérationnel qui se lit aussi comme un outil de montée en maturité - sans en avoir l'air.</p>
+      </div>
+      <div class="note-block nb-vincent">
+        <div class="label vincent">Le fil rouge «&nbsp;brief et validation&nbsp;»</div>
+        <p>Ce fil répond à un constat concret&nbsp;: les demandes digitales arrivent souvent sans contexte, sans objectif, sans budget. Au lieu de dire «&nbsp;vos briefs sont incomplets&nbsp;», on installe à chaque phase la bonne pratique du brief comme un réflexe naturel du cycle.</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PRÉAMBULE - Le digital chez Comfluence -->
+  <!-- ============================================================ -->
+  <section class="slide" id="preambule">
+    <div class="slide-main">
+      <div class="kicker">Préambule · Le digital chez Comfluence</div>
+      <h2 class="h-title wide"><span class="num-inline">01</span> Le modèle digital Comfluence&nbsp;: <span class="accent">une dimension de l'influence, pas un service d'exécution</span>.</h2>
+      <p class="lede-row">Ce que la direction a décidé. Ce qui donne son sens à tout ce qui suit.</p>
+      <p class="strong">Les parti pris qui traversent tout le guide&nbsp;:</p>
+      <ul class="bullets">
+        <li><strong>Le digital intervient dès l'amont</strong> - pas en bout de chaîne. Chaque consultant intègre des réflexes numériques dans sa pratique.</li>
+        <li><strong>On éclaire avant d'amplifier</strong> - la lecture du terrain numérique nourrit la stratégie avant toute prise de parole.</li>
+        <li><strong>On mesure pour décider, pas pour justifier</strong> - les KPIs sont des outils de pilotage, pas des courbes qui rassurent.</li>
+        <li><strong>On travaille ensemble à chaque étape</strong> - AP, RP, Digital : pas en commande-livraison, mais en collaboration dès le brief.</li>
+      </ul>
+      <p class="intention">Deux pages que tout le monde lit une fois. Le «&nbsp;pourquoi&nbsp;» avant le «&nbsp;comment&nbsp;». Après, on ne revient plus dessus - le cycle incarne ces principes dans chaque phase.</p>
+    </div>
+    <aside class="lucius-note">
+      <div class="note-block nb-vincent">
+        <div class="label vincent">Note pour Vincent</div>
+        <p class="italic-intro">Ce préambule est le seul endroit du guide où la direction prend la parole directement.</p>
+        <p>C'est un acte d'engagement&nbsp;: vous posez le cadre, et le guide déroule les pratiques. Dans le document final, c'est signé de la direction - pas de Lucius. Les parti pris listés ici sont la traduction opérationnelle interne des orientations validées avec vous.</p>
+      </div>
+      <div class="note-block nb-warning">
+        <div class="label warning">Note de rédaction</div>
+        <p>La V5 listait 6 parti pris, réduits à 4 ici. Certains se recoupaient. Viser 3-4 percutants max pour un préambule de 2 pages.</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- Préambule - Hors scope -->
+  <section class="slide" id="hors-scope">
+    <div class="slide-main">
+      <div class="kicker">Préambule · Périmètre</div>
+      <h2 class="h-title wide"><span class="num-inline">02</span> Ce que ce guide <span class="accent">ne couvre pas</span>.</h2>
+      <p class="lede-row">Ce guide traite de la pratique digitale au quotidien. Il ne couvre pas&nbsp;:</p>
+      <ul class="bullets">
+        <li><strong>Le recrutement et la constitution des équipes digitales</strong> - sujet de direction, pas de guide opérationnel</li>
+        <li><strong>Le choix des outils et plateformes</strong> - les outils changent, les réflexes restent</li>
+        <li><strong>La formation et la montée en compétences</strong> - le guide installe des standards, ce n'est pas un programme de formation</li>
+        <li><strong>La réorganisation interne</strong> - le guide dit comment travailler dans le cadre actuel</li>
+        <li><strong>Le social listening outillé et la data avancée</strong> - le guide pose les réflexes accessibles à tous, pas l'industrialisation</li>
+        <li><strong>La veille stratégique structurée</strong> - le guide pose la vigilance comme réflexe, pas comme process outillé</li>
+      </ul>
+      <p class="intention">Ces sujets existent, ils sont importants, mais ils relèvent d'autres chantiers. Le guide est une pièce du puzzle, pas le puzzle entier.</p>
+    </div>
+    <aside class="lucius-note">
+      <div class="note-block nb-warning">
+        <div class="label warning">Note de rédaction</div>
+        <p class="italic-intro">Ce bloc «&nbsp;hors scope&nbsp;» protège le guide.</p>
+        <p>Il évite deux risques&nbsp;: (1) qu'on nous reproche de ne pas avoir traité ces sujets, (2) que le lecteur attende du guide quelque chose qu'il ne peut pas donner.</p>
+        <p>C'est aussi un signal à Vincent&nbsp;: ces sujets existent, ils sont importants, mais ils relèvent d'autres chantiers.</p>
+        <p><strong>Garder court&nbsp;:</strong> 5-6 lignes max dans le document final. L'esprit&nbsp;: «&nbsp;voici notre périmètre, assumé.&nbsp;»</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PHASE 1 - AVANT-VENTE -->
+  <!-- ============================================================ -->
+  <section class="slide" id="phase1">
+    <div class="slide-main">
+      <div class="phase-header">
+        <div class="phase-num">1</div>
+        <div>
+          <div class="phase-label">Phase 1</div>
+          <div class="phase-title">Avant-vente</div>
+        </div>
+      </div>
+      <p class="lede-row">Le moment où tout se joue. Si le digital n'est pas dans la reco, il sera en bout de chaîne pour le reste de la mission.</p>
+      <p class="strong">Les réflexes digitaux en avant-vente&nbsp;:</p>
+      <ul class="bullets">
+        <li><strong>Lire le terrain numérique</strong> - Qu'est-ce qui se passe en ligne sur le sujet du client&nbsp;? Quels acteurs sont visibles&nbsp;? Quelles dynamiques sont à l'oeuvre&nbsp;?</li>
+        <li><strong>Évaluer la pertinence d'un volet digital</strong> - Critères de décision, dimensionnement réaliste, ce qu'on peut promettre et ce qu'on ne promet pas</li>
+        <li><strong>Ce que doit contenir la reco</strong> - Une lecture du terrain numérique (même sommaire), un dimensionnement réaliste, des objectifs mesurables, un cadrage des ressources</li>
+      </ul>
+      <div class="callout" style="margin-top:18px">
+        <p><strong>Pour l'argumentaire digital face au client</strong> → cf. le discours digital (trames par situation, FAQ). Le guide ne le duplique pas.</p>
+      </div>
+      <p class="intention">Que n'importe quel consultant, même sans expertise digitale, ait les réflexes pour intégrer une dimension numérique dès la proposition.</p>
+    </div>
+    <aside class="lucius-note">
+      <div class="note-block nb-warning">
+        <div class="label warning">Note de rédaction - allégement</div>
+        <p class="italic-intro">La V5 avait 4 bullets distincts (réflexes, savoir quand proposer, argumenter, DoD reco) qui se recoupaient.</p>
+        <p>Fusionnés en un seul bloc «&nbsp;réflexes + DoD reco intégrée&nbsp;». Renvoi au discours pour l'argumentaire client. Le point «&nbsp;cadre de pilotage dès la reco&nbsp;» est traité dans la slide suivante (lien avec phase 4B).</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- Phase 1 - Encart : Lecture du terrain numérique -->
+  <section class="slide" id="terrain-numerique">
+    <div class="slide-main">
+      <div class="kicker">Phase 1 · Encart développé</div>
+      <h2 class="h-title wide"><span class="num-inline">04</span> <span class="accent">La lecture du terrain numérique</span></h2>
+      <p class="lede-row">Deux niveaux de lecture, selon le temps et les moyens disponibles.</p>
+
+      <div class="encart">
+        <div class="encart-label">Niveau 1 - Lecture centrée client (le réflexe de base)</div>
+        <p>Avant de finaliser une reco, passer du temps à regarder ce qui se passe en ligne sur le sujet du client. Pas besoin d'outil dédié ni d'être data analyst.</p>
+        <p class="strong">Les questions de base&nbsp;:</p>
+        <ul class="bullets">
+          <li>Qui parle de ce sujet en ligne&nbsp;? Qui pèse&nbsp;?</li>
+          <li>Quelles dynamiques sont à l'oeuvre (controverses, consensus, émergences)&nbsp;?</li>
+          <li>Qu'est-ce que ça implique pour la stratégie du client&nbsp;?</li>
+        </ul>
+        <p class="muted">Approche qualitative et stratégique, pas du monitoring industriel.</p>
+      </div>
+
+      <div class="encart" style="margin-top:24px">
+        <div class="encart-label">Niveau 2 - Veille de contexte et détection d'insights (l'horizon)</div>
+        <p>Au-delà du sujet du client&nbsp;: qu'est-ce qui se passe dans le paysage numérique qui pourrait compter pour lui&nbsp;?</p>
+        <ul class="bullets">
+          <li><strong>Le secteur face au numérique</strong> - Quels enjeux numériques spécifiques à son industrie&nbsp;? Quels déplacements d'audience&nbsp;?</li>
+          <li><strong>Tendances et technologies émergentes</strong> - IA générative, évolutions algorithmiques, nouvelles plateformes, formats émergents</li>
+          <li><strong>Opportunités cachées derrière le brief</strong> - Territoires d'expression, alliés potentiels, angles que le brief ne mentionne pas</li>
+        </ul>
+        <p class="muted">Ce deuxième niveau est ce qui distingue un prestataire qui exécute d'un conseil qui anticipe.</p>
+      </div>
+    </div>
+    <aside class="lucius-note">
+      <div class="note-block nb-vincent">
+        <div class="label vincent">Note pour Vincent</div>
+        <p class="italic-intro">Les deux niveaux de cet encart.</p>
+        <p>Le niveau 1 est le réflexe de base qu'on installe chez tout consultant - c'est le geste du planneur stratégique digital que Comfluence n'a pas, rendu accessible sous un nom simple.</p>
+        <p>Le niveau 2 est la veille stratégique de contexte. Aujourd'hui, personne ne fait ce travail systématiquement chez Comfluence. Le guide ne prétend pas résoudre ce manque, mais il le nomme et il pose la direction.</p>
+      </div>
+      <div class="note-block nb-warning">
+        <div class="label warning">Note de rédaction - calibrage</div>
+        <p>1,5 page max pour les deux niveaux ensemble. Le niveau 1 est le coeur (2/3 de l'espace). Le niveau 2 posé en quelques lignes comme l'horizon. L'esprit&nbsp;: «&nbsp;voici les questions à se poser&nbsp;», pas «&nbsp;voici les réponses&nbsp;».</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- Phase 1 - Compte récurrent -->
+  <section class="slide" id="compte-recurrent">
+    <div class="slide-main">
+      <div class="kicker">Phase 1 · Compte récurrent</div>
+      <h2 class="h-title wide"><span class="num-inline">05</span> Pour un compte digital récurrent&nbsp;: <span class="accent">poser le cadre de pilotage dès la reco</span>.</h2>
+      <p class="lede-row">Quand on propose un accompagnement digital dans la durée, la reco ne se limite pas aux livrables.</p>
+      <p class="strong">Elle pose aussi&nbsp;:</p>
+      <ul class="bullets">
+        <li>Quels <strong>rituels de pilotage</strong> avec le client (fréquence, format, contenu)</li>
+        <li>Quel <strong>ratio conseil/exécution</strong></li>
+        <li>Quels <strong>KPIs</strong> on se donne les moyens de suivre</li>
+        <li>Quelle <strong>coordination avec les autres pôles</strong> sur ce compte</li>
+      </ul>
+      <div class="callout dark" style="margin-top:24px">
+        <h4>Le principe</h4>
+        <p>C'est à la reco qu'on décide comment on va piloter, pas une fois que le compte tourne depuis deux ans.</p>
+      </div>
+      <p class="intention">Que pour les comptes récurrents, le cadre de pilotage soit pensé avant que le compte ne démarre.</p>
+    </div>
+    <aside class="lucius-note">
+      <div class="note-block nb-vincent">
+        <div class="label vincent">Note pour Vincent</div>
+        <p class="italic-intro">Pourquoi le cadre de pilotage se décide à l'avant-vente.</p>
+        <p>Nos audits internes montrent un pattern récurrent&nbsp;: des accompagnements lancés sans objectifs formalisés, sans KPIs contractualisés, sans rituels de pilotage stratégique, avec un ratio conseil/exécution déséquilibré dès le départ.</p>
+        <p>Résultat&nbsp;: des comptes qui tournent en mode production pendant des années sans que personne ne se pose la question «&nbsp;est-ce que le combat du client avance&nbsp;?&nbsp;».</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PHASE 2 - CADRAGE / LANCEMENT -->
+  <!-- ============================================================ -->
+  <section class="slide" id="phase2">
+    <div class="slide-main">
+      <div class="phase-header">
+        <div class="phase-num">2</div>
+        <div>
+          <div class="phase-label">Phase 2</div>
+          <div class="phase-title">Cadrage / lancement de mission</div>
+        </div>
+      </div>
+      <p class="lede-row">Le brief initial conditionne tout ce qui suit. Un brief digital flou produit des livrables flous.</p>
+
+      <h4>Le brief client, du point de vue du digital</h4>
+      <p>A-t-on les informations stratégiques nécessaires pour travailler&nbsp;? Objectifs du client, cibles, messages clés, positionnement des acteurs, contraintes. Si ces informations manquent, c'est maintenant qu'on les demande.</p>
+
+      <h4 class="mt">La question préalable&nbsp;: est-ce que je sollicite le pôle digital&nbsp;?</h4>
+      <div class="two-col">
+        <div>
+          <div class="callout small">
+            <p><strong>Je gère moi-même si&nbsp;:</strong> c'est un post simple, une publication ponctuelle, du relais de contenu existant, et que je connais les standards qualité (cf phase 3).</p>
+          </div>
+        </div>
+        <div>
+          <div class="callout small">
+            <p><strong>Je sollicite le digital si&nbsp;:</strong> il y a un enjeu stratégique, une dimension analytique, un volume significatif, un client exigeant sur le digital, ou un format nouveau pour moi.</p>
+          </div>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:14px">Dans les deux cas, les mêmes standards qualité s'appliquent. Ce qui change, c'est le niveau d'expertise mobilisé, pas le niveau d'exigence.</p>
+
+      <h4 class="mt">Le brief livrable</h4>
+      <p>Contexte de la demande, objectif du livrable, cible, format attendu, budget, délai, circuit de validation. Ce qu'on donne, ce qu'on demande, à qui, dans quel délai. <strong>Si ces éléments manquent, on ne démarre pas.</strong></p>
+
+      <h4 class="mt">Poser les KPIs dès le départ</h4>
+      <p>Définis avec le client, pas pour lui. La question filtre&nbsp;: «&nbsp;si cet indicateur monte ou descend, qu'est-ce qu'on décide différemment&nbsp;?&nbsp;» Si la réponse est «&nbsp;rien&nbsp;», ce n'est pas un bon KPI. → Cf phase 4 pour la méthode des 3 niveaux de KPIs.</p>
+
+      <p class="intention">Que le cadrage d'une mission intègre systématiquement la dimension digitale. Pas de brief, pas de livrable.</p>
+    </div>
+    <aside class="lucius-note">
+      <div class="note-block nb-vincent">
+        <div class="label vincent">Note pour Vincent</div>
+        <p class="italic-intro">Pourquoi on légitime le «&nbsp;faire soi-même&nbsp;».</p>
+        <p>Aujourd'hui, les AP font déjà du digital eux-mêmes. C'est du bricolage, mais ça existe et ça ne va pas disparaître. Plutôt que de l'ignorer ou de l'interdire, on le reconnaît en posant un cadre&nbsp;: tu peux faire toi-même sous certaines conditions, et les mêmes standards s'appliquent.</p>
+        <p>Le message implicite&nbsp;: on vous fait confiance, mais ce que vous produisez engage l'agence.</p>
+      </div>
+      <div class="note-block nb-warning">
+        <div class="label warning">Note de rédaction - allégement</div>
+        <p>Le détail des 3 niveaux de KPIs vit en phase 4 (sa maison naturelle). La phase 2 se contente de poser le principe + renvoi. Le go/no-go est intégré dans le brief livrable («&nbsp;si ces éléments manquent, on ne démarre pas&nbsp;»).</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PHASE 3 - PRODUCTION / EXÉCUTION -->
+  <!-- ============================================================ -->
+  <section class="slide" id="phase3">
+    <div class="slide-main">
+      <div class="phase-header">
+        <div class="phase-num">3</div>
+        <div>
+          <div class="phase-label">Phase 3</div>
+          <div class="phase-title">Production / exécution</div>
+        </div>
+      </div>
+      <p class="lede-row">Produire bien, avec les moyens qu'on a, sans sacrifier la qualité.</p>
+
+      <h4>Choisir et argumenter un format</h4>
+      <p>Pas un catalogue de formats&nbsp;: une grille d'arbitrage. On choisit un format parce qu'il répond à un objectif, pour une cible, avec les ressources disponibles. «&nbsp;Moins mais mieux&nbsp;» est une stratégie, pas un aveu de faiblesse.</p>
+
+      <h4 class="mt">Standards qualité et Definition of Done par livrable</h4>
+      <p>Ce que doit contenir chaque livrable type pour être considéré comme «&nbsp;fini&nbsp;» et envoyable au client. → Cf annexe pour le récap des DoD par livrable.</p>
+      <ul class="bullets">
+        <li><strong>Un reporting</strong> contient&nbsp;: synthèse décisionnelle + données + analyse + recommandations (cf phase 4)</li>
+        <li><strong>Une ligne éditoriale</strong> contient&nbsp;: principes éditoriaux, ton, formats, fréquences, exemples</li>
+        <li><strong>Une créa digitale</strong> contient&nbsp;: conformité brief, cohérence visuelle, adaptation aux specs plateforme</li>
+        <li><strong>Un contenu</strong> (post, article) contient&nbsp;: message, CTA le cas échéant, visuels validés, sources vérifiées</li>
+      </ul>
+
+      <h4 class="mt">La validation se reporte au brief</h4>
+      <p>On ne valide pas «&nbsp;au feeling&nbsp;». On valide en se reportant au brief livrable posé en phase 2. Conforme&nbsp;? On envoie. Pas conforme&nbsp;? On corrige ou on renégocie le brief.</p>
+
+      <div class="callout dark" style="margin-top:18px">
+        <h4>Le brief est le contrat de qualité.</h4>
+        <p>Que le livrable soit produit par le pôle digital ou par un consultant AP/RP, les standards sont les mêmes.</p>
+      </div>
+      <p class="intention">Que chaque livrable digital qui sort de l'agence soit défendable, quel que soit le consultant qui l'a produit.</p>
+    </div>
+    <aside class="lucius-note">
+      <div class="note-block nb-vincent">
+        <div class="label vincent">Note pour Vincent</div>
+        <p class="italic-intro">La DoD, c'est votre «&nbsp;marche commune&nbsp;».</p>
+        <p>Christophe a dit en entretien&nbsp;: «&nbsp;il manque une marche commune, un niveau attendu clair.&nbsp;» Les Definition of Done par livrable sont exactement cette marche commune. Aujourd'hui, la qualité des livrables dépend de qui les produit. Demain, avec les DoD, chaque livrable qui sort est défendable.</p>
+      </div>
+      <div class="note-block nb-warning">
+        <div class="label warning">Note de rédaction</div>
+        <p>Les DoD sont résumées ici dans le corps et détaillées en annexe (récap). «&nbsp;Arbitrages courants&nbsp;» (qualité vs délai, quand dire non) supprimé&nbsp;: c'est du management, pas du digital. L'essence est posée dans «&nbsp;les standards sont les mêmes quel que soit le producteur&nbsp;».</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PHASE 4A - PILOTAGE DE MISSION -->
+  <!-- ============================================================ -->
+  <section class="slide" id="phase4a">
+    <div class="slide-main">
+      <div class="phase-header">
+        <div class="phase-num">4A</div>
+        <div>
+          <div class="phase-label">Phase 4A</div>
+          <div class="phase-title">Pilotage de mission</div>
+        </div>
+      </div>
+      <p class="lede-row">C'est ici qu'on se différencie. Pas par les chiffres - par ce qu'on en fait.</p>
+
+      <h4>Le reporting comme outil de décision</h4>
+      <p>Structure type&nbsp;: synthèse décisionnelle + données + analyse + recommandations. Le client doit pouvoir lire le reporting en 5 minutes et savoir quoi décider. Si ce n'est pas le cas, le reporting est raté.</p>
+      <p class="muted">Présenter une contre-performance&nbsp;: constater factuellement, expliquer le contexte, proposer un ajustement. Ne jamais minimiser, ne jamais dramatiser.</p>
+
+      <h4 class="mt">Les 3 niveaux de KPI</h4>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-num">M</div>
+          <h4>Le méta-KPI</h4>
+          <p>Est-ce que le combat du client avance&nbsp;? C'est le KPI qu'on pose en point de pilotage stratégique (trimestriel/semestriel). Le plus dur à construire - mais c'est ce qui distingue un prestataire d'un conseil.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">O</div>
+          <h4>Le KPI opérationnel</h4>
+          <p>Reach, engagement, croissance, tonalité, reprises. Les métriques de la machine. Le corps du reporting mensuel. Ce qu'un KPI standard dit - et ce qu'il ne dit pas.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">F</div>
+          <h4>Le KPI de façade</h4>
+          <p>Le chiffre qui rassure le client. On ne le renie pas, mais on sait que ce n'est pas ça qui prouve notre valeur. On l'utilise avec lucidité, jamais comme seul indicateur.</p>
+        </div>
+      </div>
+
+      <h4 class="mt">Quel KPI, dans quel contexte</h4>
+      <ul class="bullets">
+        <li><strong>En reporting mensuel</strong> → KPIs opérationnels + quelques vanity metrics contextualisés</li>
+        <li><strong>En point de pilotage stratégique</strong> (trimestriel/semestriel) → Méta-KPIs + tendances</li>
+        <li><strong>En renouvellement / bilan annuel</strong> → Méta-KPIs comme preuve de valeur</li>
+      </ul>
+
+      <h4 class="mt">Checkpoints stratégiques</h4>
+      <p>À quelle fréquence on prend du recul avec le client. On continue&nbsp;? On adapte la stratégie&nbsp;? On adapte les moyens&nbsp;? Au checkpoint, on relit aussi le terrain numérique (cf encart phase 1).</p>
+
+      <p class="intention">Que le reporting devienne une conversation stratégique, pas une justification.</p>
+    </div>
+    <aside class="lucius-note">
+      <div class="note-block nb-vincent">
+        <div class="label vincent">Note pour Vincent</div>
+        <p class="italic-intro">C'est ici la «&nbsp;disruption&nbsp;» que vous visez.</p>
+        <p>Vous avez dit en atelier&nbsp;: «&nbsp;les KPIs, c'est l'endroit où on peut disrupter nos concurrents.&nbsp;» Cette section est la traduction opérationnelle de cette ambition.</p>
+        <p>La plupart des agences reportent des vanity metrics. Ce que le guide installe, c'est une culture de la mesure à trois niveaux. C'est la dernière couche (le méta-KPI) qui fait la différence entre un exécutant et un conseil.</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PHASE 4B - PILOTAGE DE COMPTE -->
+  <!-- ============================================================ -->
+  <section class="slide" id="phase4b">
+    <div class="slide-main">
+      <div class="phase-header">
+        <div class="phase-num">4B</div>
+        <div>
+          <div class="phase-label">Phase 4B · Encart développé</div>
+          <div class="phase-title">Piloter un compte digital dans la durée</div>
+        </div>
+      </div>
+      <p class="lede-row">Le pilotage de mission (4A) garantit qu'on exécute bien. Le pilotage de compte garantit qu'on se pose les bonnes questions sur la durée.</p>
+
+      <div class="encart">
+        <div class="encart-label">À la naissance du compte</div>
+        <p>Quand un compte digital récurrent démarre (cf phase 1), on installe le cadre de pilotage&nbsp;:</p>
+        <ul class="bullets">
+          <li>Quels <strong>rituels</strong> avec le client&nbsp;? (comité éditorial mensuel, point stratégique trimestriel, bilan annuel - a minima)</li>
+          <li>Comment sont répartis le <strong>conseil et l'exécution</strong>&nbsp;? (ratio acté, pas subi)</li>
+          <li>Quels <strong>KPIs stratégiques</strong> pour ce compte&nbsp;? (posés avec le client, cf 4A)</li>
+          <li>Comment s'organise la <strong>coordination inter-pôles</strong>&nbsp;?</li>
+          <li>Quels <strong>assets du client</strong> sont mobilisables&nbsp;? (données, études, partenariats, experts internes)</li>
+        </ul>
+      </div>
+
+      <div class="encart" style="margin-top:24px">
+        <div class="encart-label">En cours de route - la revue de compte</div>
+        <p>Une ou deux fois par an, se poser ces questions&nbsp;:</p>
+        <ul class="bullets">
+          <li>Est-ce qu'on sait ce qu'on cherche à obtenir sur ce compte&nbsp;?</li>
+          <li>Nos recommandations passées ont-elles été suivies d'effet&nbsp;?</li>
+          <li>Le ratio conseil/exécution est-il toujours le bon&nbsp;?</li>
+          <li>Exploite-t-on les assets du client&nbsp;?</li>
+          <li>Le digital est-il piloté en cohérence avec les autres pôles&nbsp;?</li>
+          <li><strong>Qu'est-ce qui a bougé dans le paysage numérique&nbsp;?</strong> (cf encart phase 1, niveau 2)</li>
+          <li>Est-ce qu'on devrait proposer autre chose au client&nbsp;?</li>
+        </ul>
+      </div>
+
+      <p class="intention">Que chaque compte digital soit piloté avec lucidité - qu'on sache pourquoi on fait ce qu'on fait, qu'on mesure si ça marche, et qu'on ait le courage de changer de cap.</p>
+    </div>
+    <aside class="lucius-note">
+      <div class="note-block nb-vincent">
+        <div class="label vincent">Note pour Vincent</div>
+        <p class="italic-intro">Ce que nos audits internes révèlent.</p>
+        <p>Le pattern est récurrent&nbsp;: des accompagnements lancés sans objectifs formalisés, des diagnostics qui se répètent d'un bilan à l'autre, des initiatives lancées puis abandonnées sans post-mortem, des budgets qui triplent sans analyse du rapport moyens/valeur.</p>
+        <p>Le guide ne pointe pas ces constats. Il installe les réflexes qui, s'ils avaient été en place dès le départ, auraient évité ces situations.</p>
+        <p>C'est aussi le sujet qui fait le lien le plus direct avec le discours commercial&nbsp;: si on promet du conseil et de l'influence, alors il faut un cadre de pilotage qui permette de vérifier qu'on tient cette promesse.</p>
+      </div>
+      <div class="note-block nb-warning">
+        <div class="label warning">Note de rédaction - calibrage</div>
+        <p>1,5 page max pour l'encart (naissance + revue). Le risque serait de tomber dans un process lourd. L'esprit&nbsp;: «&nbsp;quelques questions à se poser, quelques rituels à installer, et surtout la lucidité.&nbsp;»</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PHASE 5 - CAPITALISATION / REX -->
+  <!-- ============================================================ -->
+  <section class="slide" id="phase5">
+    <div class="slide-main">
+      <div class="phase-header">
+        <div class="phase-num">5</div>
+        <div>
+          <div class="phase-label">Phase 5</div>
+          <div class="phase-title">Capitalisation / REX</div>
+        </div>
+      </div>
+      <p class="lede-row">Ce qu'on garde, comment on s'en ressert. Le réflexe qui manque le plus aujourd'hui.</p>
+
+      <h4>Le post-mortem simplifié</h4>
+      <p class="strong">3 questions à se poser à la fin d'une mission ou d'un cycle&nbsp;:</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-num">1</div>
+          <h4>Qu'est-ce qui a bien marché&nbsp;?</h4>
+          <p>Ce qui a fonctionné, les choix qui ont payé, les formats ou approches à réutiliser.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">2</div>
+          <h4>Qu'est-ce qu'on ferait différemment&nbsp;?</h4>
+          <p>Ce qui n'a pas marché ou ce qui aurait pu être mieux, sans chercher de coupable.</p>
+        </div>
+        <div class="card">
+          <div class="card-num">3</div>
+          <h4>Qu'est-ce qu'on garde pour la suite&nbsp;?</h4>
+          <p>Les enseignements, les templates, les données clés à archiver.</p>
+        </div>
+      </div>
+
+      <h4 class="mt">Quoi archiver, où, pour qui</h4>
+      <p>Les livrables, les cas, les données clés. L'objectif minimum&nbsp;: <strong>que la personne qui reprend un compte ne reparte pas de zéro</strong>.</p>
+
+      <p class="intention">Installer un premier réflexe de capitalisation, pas un système de knowledge management complet.</p>
+    </div>
+    <aside class="lucius-note">
+      <div class="note-block nb-note">
+        <div class="label">Note de rédaction</div>
+        <p class="italic-intro">Déjà léger. Rien à couper. Garder 1 page max.</p>
+        <p>Le risque ici c'est l'inverse&nbsp;: que ce soit trop court pour être pris au sérieux. Un exemple concret («&nbsp;on vient de finir la mission X, voici ce qu'on archiverait&nbsp;») pourrait aider à rendre ça tangible.</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- ANNEXES -->
+  <!-- ============================================================ -->
+  <section class="slide" id="annexes">
+    <div class="slide-main">
+      <div class="kicker">Annexes</div>
+      <h2 class="h-title wide"><span class="num-inline">12</span> Références et outils.</h2>
+
+      <h4>Lexique</h4>
+      <p>Quelques notions clés pour s'assurer qu'on parle de la même chose (digital, réseaux sociaux, influence digitale, KPI, etc.). Pas un dictionnaire - un alignement de vocabulaire.</p>
+
+      <h4 class="mt">Récap des DoD par type de livrable</h4>
+      <p>Tableau de référence rapide&nbsp;: pour chaque livrable type (reco, brief, ligne édito, créa, contenu, reporting), les éléments qui doivent y figurer pour qu'il soit considéré comme fini.</p>
+      <div class="callout dark" style="margin-top:14px">
+        <p><strong>C'est la page qu'on ouvre quand on se demande «&nbsp;est-ce que mon truc est prêt&nbsp;?&nbsp;»</strong></p>
+      </div>
+
+      <h4 class="mt">Pour aller plus loin</h4>
+      <p>Lectures recommandées pour ceux qui veulent approfondir. Articles, ouvrages, références sur l'influence digitale, la mesure d'impact, la stratégie de contenus.</p>
+    </div>
+    <aside class="lucius-note">
+      <div class="note-block nb-note">
+        <div class="label">Note de rédaction</div>
+        <p class="italic-intro">Le récap DoD en annexe est le meilleur candidat pour être la page la plus consultée du guide.</p>
+        <p>C'est la seule annexe qui a une utilité au quotidien. Le lexique et la biblio sont du «&nbsp;nice to have&nbsp;».</p>
+        <p>Si on doit couper des annexes&nbsp;: on coupe la biblio d'abord, le lexique ensuite, le récap DoD jamais.</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- CLOSING - Synthèse -->
+  <!-- ============================================================ -->
+  <section class="slide closing lucius-slide" id="closing">
+    <div class="slide-main">
+      <div class="kicker">En synthèse · Vue d'ensemble</div>
+      <h2 class="h-display closing-line">Un cycle complet, des réflexes installés, <em>un niveau d'exigence partagé.</em></h2>
+
+      <table class="recap-table" style="margin-top:36px">
+        <thead>
+          <tr><th>Section</th><th>Contenu principal</th><th>Intention</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Préambule</td><td>Modèle digital CF, parti pris, périmètre</td><td>Le cadre commun, le «&nbsp;pourquoi&nbsp;»</td></tr>
+          <tr><td>Avant-vente</td><td>Réflexes digitaux, lecture du terrain, cadre de pilotage</td><td>Le digital dans la reco, pas après</td></tr>
+          <tr><td>Cadrage</td><td>Brief client, brief livrable, «&nbsp;je fais moi-même&nbsp;?&nbsp;», KPIs</td><td>Les bonnes questions, aux bonnes personnes</td></tr>
+          <tr><td>Production</td><td>Choix de formats, DoD par livrable, validation = brief</td><td>Chaque livrable est défendable</td></tr>
+          <tr><td>Pilotage 4A</td><td>Reporting (DoD), 3 niveaux de KPIs, checkpoints</td><td>Le reporting comme conversation stratégique</td></tr>
+          <tr><td>Pilotage 4B</td><td>Naissance du compte + revue + veille de contexte</td><td>Piloter avec lucidité</td></tr>
+          <tr><td>Capitalisation</td><td>Post-mortem, archivage</td><td>Ne plus repartir de zéro</td></tr>
+          <tr><td>Annexes</td><td>Lexique, récap DoD, bibliographie</td><td>Références</td></tr>
+        </tbody>
+      </table>
+
+      <div class="signature" style="margin-top:48px">
+        <div>
+          <div class="strong">Comfluence · Guide de bonnes pratiques en influence digitale · Structure V5</div>
+          <div class="muted">Fil rouge «&nbsp;brief et validation&nbsp;» · Estimation après allégement&nbsp;: 16-19 pages · Validation Vincent</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="prevnext">
+  <button id="prev" aria-label="Précédent">←</button>
+  <button id="next" aria-label="Suivant">→</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
